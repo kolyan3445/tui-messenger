@@ -4,7 +4,11 @@
 
 Just do
 ```
-cargo build
+cargo build --release
+```
+or
+```
+cargo build --release --target <your-desired-target-arch-system>
 ```
 ## Dependencies
 ```
